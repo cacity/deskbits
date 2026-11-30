@@ -21,6 +21,7 @@ def files(folder,prefix):
     for path in folder.rglob('*'):
         if not path.is_file():continue
         if any(name in path.parts for name in ('__pycache__','.venv','.cache')):continue
+        if 'source' in Path(prefix).parts and 'models' in path.relative_to(folder).parts:continue
         if path.suffix in ('.pyc','.log') or path.name.endswith('-runtime.txt'):continue
         yield path,Path(prefix)/path.relative_to(folder)
 
