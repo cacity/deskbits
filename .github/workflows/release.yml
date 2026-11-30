@@ -25,7 +25,7 @@ jobs:
       - name: Prepare build environment
         run: |
           New-Item -ItemType Directory -Path verification -Force | Out-Null
-          python -m pip install -r source/03-lan-share/requirements.txt pyinstaller psutil fastapi==0.115.6 httpx==0.27.2
+          python -m pip install -r source/03-lan-share/requirements.txt pyinstaller psutil fastapi==0.115.6 httpx==0.27.2 PyMuPDF
           if ($LASTEXITCODE -ne 0) { throw 'Build dependency installation failed' }
       - name: Test shared desktop tools
         working-directory: source/03-lan-share
