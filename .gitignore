@@ -1,0 +1,17 @@
+.build/
+archives/
+packages/
+__pycache__/
+*.pyc
+*.log
+*.dpapi
+.env
+.env.*
+!.env.example
+.venv/
+models/
+data/
+pairing/
+*.sqlite*
+*.dlens
+verification/

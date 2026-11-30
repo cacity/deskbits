@@ -1,0 +1,72 @@
+[
+  {
+    "id": "01-vlc-video",
+    "name": "VLC视频服务",
+    "mode": "video",
+    "source": "source/01-vlc-video",
+    "package": "packages/windows-x64/01-vlc-video"
+  },
+  {
+    "id": "02-flip-clock",
+    "name": "翻页时钟",
+    "mode": "clock",
+    "source": "source/02-flip-clock",
+    "package": "packages/windows-x64/02-flip-clock"
+  },
+  {
+    "id": "03-lan-share",
+    "name": "局域网共享",
+    "mode": "share",
+    "source": "source/03-lan-share",
+    "package": "packages/windows-x64/03-lan-share"
+  },
+  {
+    "id": "04-clipboard",
+    "name": "剪贴板历史",
+    "mode": "clipboard",
+    "source": "source/04-clipboard",
+    "package": "packages/windows-x64/04-clipboard"
+  },
+  {
+    "id": "05-pdf-translation",
+    "name": "PDF转换与翻译",
+    "mode": "pdf",
+    "source": "source/05-pdf-translation",
+    "package": "packages/windows-x64/05-pdf-translation"
+  },
+  {
+    "id": "06-live-caption",
+    "name": "实时字幕翻译",
+    "mode": "caption",
+    "source": "source/06-live-caption",
+    "package": "packages/windows-x64/06-live-caption"
+  },
+  {
+    "id": "07-taskbar-monitor",
+    "name": "任务栏监控与天气",
+    "mode": "monitor",
+    "source": "source/07-taskbar-monitor",
+    "package": "packages/windows-x64/07-taskbar-monitor"
+  },
+  {
+    "id": "08-print-queue",
+    "name": "打印任务管理",
+    "mode": "print",
+    "source": "source/08-print-queue",
+    "package": "packages/windows-x64/08-print-queue"
+  },
+  {
+    "id": "09-disklens",
+    "name": "磁盘透镜",
+    "mode": "disk",
+    "source": "source/09-disklens",
+    "package": "packages/windows-x64/09-disklens"
+  },
+  {
+    "id": "10-secure-link",
+    "name": "双电脑认证通信",
+    "mode": "secure",
+    "source": "source/10-secure-link",
+    "package": "packages/windows-x64/10-secure-link"
+  }
+]
