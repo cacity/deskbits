@@ -5,8 +5,8 @@ import json
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'archives'
-OUT.mkdir(exist_ok=True)
+OUT=ROOT/'archives/v0.1.0'
+OUT.mkdir(parents=True,exist_ok=True)
 
 
 def archive(destination, items):
