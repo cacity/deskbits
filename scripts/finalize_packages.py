@@ -5,6 +5,8 @@ import json
 
 ROOT=Path(__file__).resolve().parents[1]
 PKG=ROOT/'packages/windows-x64'
+for entry in json.loads((ROOT/'catalog.json').read_text(encoding='utf-8')):
+    (PKG/entry['id']).mkdir(parents=True,exist_ok=True)
 for folder,name in [('03-lan-share','局域网共享'),('04-clipboard','剪贴板历史'),('05-pdf-translation','PDF转换与翻译'),('07-taskbar-monitor','任务栏监控与天气')]:
     shutil.copy2(ROOT/'.build/dist/tool-runtime.exe',PKG/folder/(name+'.exe'))
 pdf=PKG/'05-pdf-translation'

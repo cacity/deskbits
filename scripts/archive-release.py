@@ -26,7 +26,7 @@ def files(folder,prefix):
 
 
 source=[]
-for name in ('source','scripts','docs','third-party-licenses'):
+for name in ('source','scripts','docs','third-party-licenses','.github'):
     source.extend(files(ROOT/name,Path('deskbits')/name))
 for name in ('README.md','LICENSE','THIRD_PARTY_NOTICES.md','catalog.json','.gitignore'):
     source.append((ROOT/name,Path('deskbits')/name))
